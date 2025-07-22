@@ -9,11 +9,11 @@ API 총 2개
 
 1. 유저 정보 조회
 (GET) /v1/users/me
-response
+[response]
 - 적어두기 (todo)
 2. 오늘 식사 기록 조회
 (GET) /v1/diets?date=yyyy-mm-dd
-response
+[response]
 - 적어두기 (todo)
 
 도메인

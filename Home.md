@@ -14,6 +14,7 @@ API 총 2개
 
 | 필드명 | 타입 | 설명 |
 | :--- | :--- | :--- |
+| `data` | `object` | 응답 데이터 컨테이너 |
 | `data.id` | `integer` | 사용자 고유 아이디 (Primary Key) |
 | `data.uuid` | `string` | UUID 형식의 고유 식별자 |
 | `data.name` | `string` | 사용자 이름 |
@@ -23,15 +24,15 @@ API 총 2개
 | `data.weight` | `float` | 사용자 체중 (kg) |
 | `data.height` | `float` | 사용자 신장 (cm) |
 | `data.smi` | `float` | 골격근량 지수 |
-| `data.fat_percentage` | `float` | 체지방률 (%) |
-| `data.target_weight` | `float` | 목표 체중 (kg) |
-| `data.target_calorie` | `integer` | 목표 칼로리 (kcal) |
-| `data.target_smi` | `float` | 목표 골격근량 지수 |
-| `data.target_fat_percentage` | `float` | 목표 체지방률 (%) |
-| `data.provider_id` | `string` | 소셜 로그인 제공자 ID |
-| `data.provider_type` | `string` | 소셜 로그인 제공자 유형 (예: google, apple) |
-| `data.created_at` | `datetime` | 레코드 생성 일시 |
-| `data.updated_at` | `datetime` | 레코드 최종 수정 일시 |
+| `data.fatPercentage` | `float` | 체지방률 (%) |
+| `data.targetWeight` | `float` | 목표 체중 (kg) |
+| `data.targetCalorie` | `integer` | 목표 칼로리 (kcal) |
+| `data.targetSmi` | `float` | 목표 골격근량 지수 |
+| `data.targetFatPercentage` | `float` | 목표 체지방률 (%) |
+| `data.providerId` | `string` | 소셜 로그인 제공자 ID |
+| `data.providerType` | `string` | 소셜 로그인 제공자 유형 (예: google, apple) |
+| `data.createdAt` | `datetime` | 레코드 생성 일시 |
+| `data.updatedAt` | `datetime` | 레코드 최종 수정 일시 |
 
 Example)
 ```

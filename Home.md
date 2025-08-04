@@ -10,7 +10,32 @@ API 총 2개
 1. 유저 정보 조회
 (GET) /v1/users/me
 [response]
-- 적어두기 (todo)
+
+Example)
+```
+{
+    "data": {
+        "id": 1,
+        "uuid": "019872ec-7ce5-70c2-b08d-68352ab03334",
+        "name": "홍길동",
+        "email": "hong.gildong@example.com",
+        "gender": "MALE",
+        "age": 30,
+        "weight": 75.5,
+        "height": 178.0,
+        "smi": 8.5,
+        "fat_percentage": 20.1,
+        "target_weight": 70.0,
+        "target_calorie": 2500,
+        "target_smi": 9.0,
+        "target_fat_percentage": 15.0,
+        "provider_type": "GOOGLE",
+        "created_at": "2023-01-01T10:00:00",
+        "updated_at": "2023-08-04T11:30:00"
+    }
+}
+```
+
 2. 오늘 식사 기록 조회
 (GET) /v1/diets?date=yyyy-mm-dd
 [response]

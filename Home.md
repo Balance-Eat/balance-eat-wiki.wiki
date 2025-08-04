@@ -62,6 +62,7 @@ Example)
 2. 오늘 식사 기록 조회
 (GET) /v1/diets?date=yyyy-mm-dd
 [response]
+
 | 필드명 | 타입 | 설명 |
 | :--- | :--- | :--- |
 | `data` | `object` | 응답 데이터 컨테이너 |

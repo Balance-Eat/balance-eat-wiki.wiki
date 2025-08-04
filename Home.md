@@ -10,6 +10,28 @@ API 총 2개
 1. 유저 정보 조회
 (GET) /v1/users/me
 [response]
+### `USER` 테이블 필드 설명
+
+| 필드명 | 타입 | 설명 |
+| :--- | :--- | :--- |
+| `id` | `integer` | 사용자 고유 아이디 (Primary Key) |
+| `uuid` | `string` | UUID 형식의 고유 식별자 |
+| `name` | `string` | 사용자 이름 |
+| `email` | `string` | 사용자 이메일 주소 |
+| `gender` | `enum` | 사용자 성별 (MALE, FEMALE) |
+| `age` | `integer` | 사용자 나이 |
+| `weight` | `float` | 사용자 체중 (kg) |
+| `height` | `float` | 사용자 신장 (cm) |
+| `smi` | `float` | 골격근량 지수 |
+| `fat_percentage` | `float` | 체지방률 (%) |
+| `target_weight` | `float` | 목표 체중 (kg) |
+| `target_calorie` | `integer` | 목표 칼로리 (kcal) |
+| `target_smi` | `float` | 목표 골격근량 지수 |
+| `target_fat_percentage` | `float` | 목표 체지방률 (%) |
+| `provider_id` | `string` | 소셜 로그인 제공자 ID |
+| `provider_type` | `string` | 소셜 로그인 제공자 유형 (예: google, apple) |
+| `created_at` | `datetime` | 레코드 생성 일시 |
+| `updated_at` | `datetime` | 레코드 최종 수정 일시 |
 
 Example)
 ```
